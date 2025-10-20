@@ -1,0 +1,221 @@
+# ===================================
+# Python Backend
+# ===================================
+
+/backend/.env
+/backend/.env.local
+/backend/venv
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# pyenv
+.python-version
+
+# ===================================
+# Node.js Frontend
+# ===================================
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+/frontend/coverage
+
+# Production builds
+/build
+/frontend/build
+/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===================================
+# Environment Variables
+# ===================================
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# ===================================
+# Jupyter Notebooks
+# ===================================
+
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ===================================
+# Docker
+# ===================================
+
+# Docker volumes and data
+docker-compose.override.yml
+.dockerignore
+
+# ===================================
+# Database
+# ===================================
+
+*.db
+*.sqlite
+*.sqlite3
+chromadb/
+chroma_data/
+*.duckdb
+
+# ===================================
+# Uploads & Temporary Files
+# ===================================
+
+uploads/
+temp/
+tmp/
+*.tmp
+
+# ===================================
+# Model Files & Data
+# ===================================
+
+models/
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+data/raw/
+data/processed/
+embeddings/
+vector_store/
+
+# ===================================
+# IDE & Editors
+# ===================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.history/
+
+# ===================================
+# OS Files
+# ===================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===================================
+# Logs
+# ===================================
+
+*.log
+logs/
+log/
+
+# ===================================
+# Misc
+# ===================================
+
+# Lock files (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+# poetry.lock
+
+# API keys and secrets (just in case)
+secrets/
+*.pem
+*.key
+.secrets/

@@ -1,0 +1,47 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Weaviate client
+weaviate-client==4.4.0
+
+# Google Gemini AI
+google-genai==0.3.0
+
+# Machine Learning and NLP
+torch==2.1.0
+transformers==4.35.2
+sentence-transformers==2.2.2
+Pillow==10.1.0
+numpy==1.24.3
+
+# Document processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+pytesseract==0.3.10
+
+# Image processing
+opencv-python==4.8.1.78
+
+# HTTP requests
+requests==2.31.0
+httpx==0.25.2
+
+# Data handling
+pydantic==2.5.0
+python-dateutil==2.8.2
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+
+# Optional: For advanced OCR and document processing
+# easyocr==1.7.0
+# pdf2image==1.16.3
+# layoutparser==0.3.4
